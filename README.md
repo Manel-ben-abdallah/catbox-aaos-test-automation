@@ -14,7 +14,7 @@ A Python/Shell framework running reproducible regression campaigns on emulated A
 Validating Android Automotive OS images on several architectures by hand is slow and hard to reproduce.
 
 ### Architecture
-![architecture](docs/architecture.svg)
+![architecture](docs/architecture.svg?v=40a3c39b)
 
 `Campaign configuration` → `Cuttlefish emulator (ARM, x86_64)` → `ADB on Linux` → `CATBox test runs` → `Crash detection (Logcat)` → `XML result parsing` → `Interactive HTML report`
 
@@ -47,7 +47,7 @@ Un framework Python/Shell qui exécute des campagnes de régression reproductibl
 Valider à la main des images Android Automotive OS sur plusieurs architectures est lent et difficile à reproduire.
 
 ### Architecture
-![architecture](docs/architecture.svg)
+![architecture](docs/architecture.svg?v=40a3c39b)
 
 `Campaign configuration` → `Cuttlefish emulator (ARM, x86_64)` → `ADB on Linux` → `CATBox test runs` → `Crash detection (Logcat)` → `XML result parsing` → `Interactive HTML report`
 
