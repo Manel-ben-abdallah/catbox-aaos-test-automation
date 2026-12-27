@@ -16,12 +16,12 @@ Validating Android Automotive OS images on several architectures by hand is slow
 ### Architecture
 ![architecture](docs/architecture.svg?v=40a3c39b)
 
-`Campaign configuration` → `Cuttlefish emulator (ARM, x86_64)` → `ADB on Linux` → `CATBox test runs` → `Crash detection (Logcat)` → `XML result parsing` → `Interactive HTML report`
+`Campaign configuration` → `Cuttlefish emulator (ARM, x86_64)` → `ADB on Linux` → `CATBox test runs` → `Log parsing & crash detection (Logcat)` → `XML result parsing` → `Interactive HTML report`
 
 ### My contribution
 - Designed and implemented the CATBox automated test framework (Python/Shell) on the Cuttlefish emulator
 - Multi-architecture regression campaigns: functional, performance, robustness and stability tests
-- Crash detection from Logcat
+- Log parsing (Logcat and test-run logs): errors, stack traces, crash detection, failures grouped by root cause
 - XML result parsing and interactive HTML reports (pass rates, links to logs)
 
 ### Results
@@ -49,12 +49,12 @@ Valider à la main des images Android Automotive OS sur plusieurs architectures 
 ### Architecture
 ![architecture](docs/architecture.svg?v=40a3c39b)
 
-`Campaign configuration` → `Cuttlefish emulator (ARM, x86_64)` → `ADB on Linux` → `CATBox test runs` → `Crash detection (Logcat)` → `XML result parsing` → `Interactive HTML report`
+`Campaign configuration` → `Cuttlefish emulator (ARM, x86_64)` → `ADB on Linux` → `CATBox test runs` → `Log parsing & crash detection (Logcat)` → `XML result parsing` → `Interactive HTML report`
 
 ### Ma contribution
 - Conception et réalisation du framework de tests automatisés CATBox (Python/Shell) sur l'émulateur Cuttlefish
 - Campagnes de régression multi-architectures : tests fonctionnels, de performance, de robustesse et de stabilité
-- Détection des crashs à partir de Logcat
+- Parsing des logs (Logcat et logs d'exécution) : erreurs, stack traces, détection des crashs, échecs regroupés par cause
 - Analyse des résultats XML et rapports HTML interactifs (taux de réussite, liens vers les logs)
 
 ### Résultats
